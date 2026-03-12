@@ -983,6 +983,9 @@ p {
   .footer-form-filed::placeholder {
     opacity: 1;
   }
+  .page-footer {
+    padding: 100px 0;
+  }
 }
 /* #endregion */
 
